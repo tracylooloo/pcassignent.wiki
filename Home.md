@@ -1,0 +1,13 @@
+# Amazon Echo Dot
+## Tracking Ownership
+1)data collected: Information from user voice through Alexa Voice Service natural language understanding and automatic speech recognition. JSON objects are sent to the AWS cloud, where Alexa Voice Services Lives. AWS Lambda computes intent fulfillment, Amazon Coginto for user authentication, and Amazon Polly for text to speech. 
+The data is collected through the 7 microphone array on the outer rim and center of the Echo Dot, optimized with the Alexa Audio algorithm and beam forming for noise cancellation and far-field voice recognition. I believe Amazon owns the data. 
+The data available to the user is shown through the user's Alexa mobile app. The user can see previous commands and searches as well change device settings.   
+
+2) Image of Flowchart.  
+Manufacturing and assembly happens in China.
+
+## Replicate and Replace, Critique
+
+Image of circuit prototype   
+My idea is to add a light sensor and motion sensor so that the Echo Dot can sense if the lights have been left on for a long time but there is no activity. It could then ask if anyone is in the room and send a message to the user's Alexa app asking if the user would like to turn off the lights. This would probably be done using the Alexa Skills option with AWS tools in the backend like Lambda and Redshift or anyother database. 
