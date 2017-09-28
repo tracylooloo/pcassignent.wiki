@@ -10,4 +10,5 @@ Manufacturing and assembly happens in China.
 ## Replicate and Replace, Critique
 
 Image of circuit prototype   
-My idea is to add a light sensor and motion sensor so that the Echo Dot can sense if the lights have been left on for a long time but there is no activity. It could then ask if anyone is in the room and send a message to the user's Alexa app asking if the user would like to turn off the lights. This would probably be done using the Alexa Skills option with AWS tools in the backend like Lambda and Redshift or anyother database. 
+My idea is to add a light sensor and motion sensor so that the Echo Dot can sense if the lights have been left on for a long time but there is no activity. It could then ask if anyone is in the room and send a message to the user's Alexa app asking if the user would like to turn off the lights. This would probably be done using the Alexa Skills option with AWS tools in the backend like Lambda and Redshift or anyother database.  
+This would probably be marketed as a video or infographic to demonstrate its usefulness and importance. 
