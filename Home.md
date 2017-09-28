@@ -5,6 +5,7 @@ The data is collected through the 7 microphone array on the outer rim and center
 The data available to the user is shown through the user's Alexa mobile app. The user can see previous commands and searches as well change device settings.   
 
 2) Image of Flowchart.  
+![](www.github.com/tracylooloo/pcassignent/flow.jpg)
 Manufacturing and assembly happens in China.
 
 ## Replicate and Replace, Critique
