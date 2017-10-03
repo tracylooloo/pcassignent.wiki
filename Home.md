@@ -4,8 +4,8 @@
 The data is collected through the 7 microphone array on the outer rim and center of the Echo Dot, optimized with the Alexa Audio algorithm and beam forming for noise cancellation and far-field voice recognition. I believe Amazon owns the data. 
 The data available to the user is shown through the user's Alexa mobile app. The user can see previous commands and searches as well change device settings. Every user has personalized improvement for voice recognition based on corrections you can make in the app. 
 2) Image of Flowchart.  
-![](www.github.com/tracylooloo/pcassignent/flow.jpg)
-Manufacturing and assembly happens in China.
+![](https://github.com/tracylooloo/pcassignent/blob/master/tinkercadwechodot.png)
+Manufacturing and assembly happens in China. The device is tooled and injection molded. The curved cylindrical surface with holes for speaker outlets have a specific adhesive application process during the mass manufacturing process.
 
 ## Replicate and Replace, Critique
 
